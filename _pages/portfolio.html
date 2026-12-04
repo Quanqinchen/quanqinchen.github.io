@@ -7,6 +7,65 @@ author_profile: true
 
 {% include base_path %}
 
+<style>
+.research-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.research-image {
+  width: 34%;
+  flex-shrink: 0;
+}
+
+.research-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.research-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.research-content h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.15em;
+}
+
+.research-content p {
+  font-size: 0.9em;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.research-content a {
+  text-decoration: none;
+}
+
+.research-content a:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 600px) {
+  .research-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .research-image {
+    width: 100%;
+  }
+}
+</style>
+
 <p>
 My research interests focus on biomedical science,
 bioinformatics, multi-omics integration, and the
@@ -19,18 +78,37 @@ biology with experimental approaches.
 
 {% for post in site.portfolio %}
 
-<div style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #e5e5e5;">
+<div class="research-item">
 
-  <h2 style="margin-top: 20px; margin-bottom: 12px;">
-    <a href="{{ post.url | relative_url }}">
-      {{ post.title }}
-    </a>
-  </h2>
+  <div class="research-image">
+    {% if post.path contains 'portfolio-1' %}
+      <img src="{{ '/images/research1.jpg' | relative_url }}"
+           alt="Molecular mechanisms illustration">
+    {% elsif post.path contains 'portfolio-2' %}
+      <img src="{{ '/images/research2.jpg' | relative_url }}"
+           alt="Single-cell transcriptomics illustration">
+    {% elsif post.path contains 'portfolio-3' %}
+      <img src="{{ '/images/research3.jpg' | relative_url }}"
+           alt="Multi-omics integration illustration">
+    {% endif %}
+  </div>
 
-  <div style="font-size: 0.95em; line-height: 1.7;">
+  <div class="research-content">
+    <h2>
+      <a href="{{ post.url | relative_url }}">
+        {{ post.title }}
+      </a>
+    </h2>
+
     {{ post.excerpt | markdownify }}
+
   </div>
 
 </div>
 
 {% endfor %}
+
+<p style="font-size: 0.7em; opacity: 0.7; margin-top: 20px;">
+Research illustrations are conceptual and AI-generated,
+rather than original experimental data.
+</p>
