@@ -2,7 +2,7 @@
 title: "Molecular Mechanisms of Human Diseases"
 excerpt: "Exploring disease-associated molecular alterations, cellular dysfunction, and potential therapeutic targets through computational and experimental approaches."
 collection: portfolio
---
+---
 
 ## Research Overview
 
