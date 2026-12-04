@@ -1,7 +1,30 @@
 ---
-title: "Portfolio item number 1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "Molecular Mechanisms of Human Diseases"
+excerpt: "Exploring disease-associated molecular alterations, cellular dysfunction, and potential therapeutic targets through computational and experimental approaches."
 collection: portfolio
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+## Research Overview
+
+My research interests focus on understanding the molecular and cellular mechanisms underlying human diseases.
+
+By integrating bioinformatics analysis with experimental approaches, I aim to investigate disease-associated molecular alterations, identify potential biomarkers, and explore regulatory mechanisms.
+
+## Research Objectives
+
+- Identify disease-associated genes and molecular signatures.
+- Investigate cellular and molecular regulatory mechanisms.
+- Explore potential biomarkers and therapeutic targets.
+- Integrate computational predictions with experimental validation.
+
+## Research Approaches
+
+- Bulk RNA sequencing analysis
+- Single-cell RNA sequencing analysis
+- Multi-omics data integration
+- Molecular and cellular biology
+- Functional experimental validation
+
+## Research Status
+
+Ongoing research.
