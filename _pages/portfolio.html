@@ -18,5 +18,19 @@ biology with experimental approaches.
 <h2>Research Projects</h2>
 
 {% for post in site.portfolio %}
-  {% include archive-single.html %}
+
+<div style="margin-bottom: 30px; padding-bottom: 20px; border-bottom: 1px solid #e5e5e5;">
+
+  <h2 style="margin-top: 20px; margin-bottom: 12px;">
+    <a href="{{ post.url | relative_url }}">
+      {{ post.title }}
+    </a>
+  </h2>
+
+  <div style="font-size: 0.95em; line-height: 1.7;">
+    {{ post.excerpt | markdownify }}
+  </div>
+
+</div>
+
 {% endfor %}
