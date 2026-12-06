@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "CV"
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -9,56 +9,82 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+Graduate Student in Medical Laboratory Science.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Research Interests
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- Biomedical Research
+- Molecular and Cellular Biology
+- Bioinformatics and Computational Biology
+- Single-cell Transcriptomics
+- Multi-omics Data Integration
+- Molecular Mechanisms of Human Diseases
+- Biomarker Discovery
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Research Experience
+
+My research focuses on integrating computational biology
+with experimental approaches to investigate disease-associated
+molecular alterations and regulatory mechanisms.
+
+Current research interests include:
+
+- Molecular mechanisms of human diseases
+- Single-cell transcriptomic analysis
+- Multi-omics data integration
+- Computational and experimental validation
+
+## Research Skills
+
+### Bioinformatics and Computational Biology
+
+- Bulk RNA-seq analysis
+- Single-cell RNA sequencing analysis
+- Differential gene expression analysis
+- Functional enrichment analysis (GO, KEGG, GSEA)
+- Weighted Gene Co-expression Network Analysis (WGCNA)
+- Genome-wide Association Studies (GWAS)
+- Mendelian Randomization (MR)
+- Cell-cell communication analysis
+- Protein-protein interaction network analysis
+- Multi-omics data integration
+
+### Experimental Techniques
+
+- Western Blotting (WB)
+- Quantitative Real-time PCR (qPCR)
+- Cell Culture
+- Immunofluorescence (IF)
+- Protein Extraction and Quantification
+
+## Programming and Software
+
+### Programming Languages
+
+- R
+- Python
+
+### Bioinformatics Tools
+
+- Seurat
+- Harmony
+- DESeq2
+- limma
+- clusterProfiler
+- TwoSampleMR
+- CellChat
+- Cytoscape
+- MetaboAnalyst
+
+### Scientific Visualization
+
+- GraphPad Prism
+- ImageJ / Fiji
+- ggplot2
+
+## Contact
+
+- [GitHub](https://github.com/Quanqinchen)
+- [Academic Website](https://quanqinchen.github.io/)
